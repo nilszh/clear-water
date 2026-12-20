@@ -1,0 +1,41 @@
+name: Bug report
+description: Something does not work as expected
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Which part?
+      options:
+        - View under water
+        - Look above water
+        - Key / message
+        - Game crash
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Where and when?
+      description: Sea, lake, river or pool, and the time of day in the game.
+  - type: input
+    id: version
+    attributes:
+      label: Clear Water version, VISE version and game build
+      placeholder: Clear Water 1.0, VISE 0.9.0, game build 1.0.2.1
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: vise.log
+      description: Paste the clear-water lines from vise.log or attach the file.
+      render: text

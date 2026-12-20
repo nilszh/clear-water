@@ -18,6 +18,12 @@ while diving. Above water everything looks as before.
 
 **Found a bug?** [Open an issue](https://github.com/nilszh/clear-water/issues/new/choose).
 
+## Before and after
+
+Same spot, same time: off, farther view and full view.
+
+![Clear Water: off, farther view and full view](clear-water-comparison.png)
+
 ## Features
 
 - **Two levels.** *Farther view* (about 2.5 times the game's visibility) or *full view* (about 10 times). Both also make

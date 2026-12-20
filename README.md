@@ -1,5 +1,10 @@
 # Clear Water – a clear view under water
 
+A VISE Luau script for VODKA. Press one key and the water stops being murky: you see farther and brighter
+while diving. Above water everything looks as before.
+
+![Clear Water](clear-water-cover.png)
+
 <p align="center">
   <a href="https://github.com/nilszh/clear-water/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/nilszh/clear-water?style=flat-square&color=2b3240&label=release"></a>
   <img alt="GTA VI 1.0.2.1" src="https://img.shields.io/badge/GTA%20VI-1.0.2.1-E81B2C?style=flat-square">
@@ -8,11 +13,6 @@
   <img alt="Keyboard: U key" src="https://img.shields.io/badge/keyboard-U%20key-2b3240?style=flat-square">
   <a href="https://github.com/nilszh/clear-water/blob/main/LICENSE"><img alt="License: MIT" src="https://img.shields.io/github/license/nilszh/clear-water?style=flat-square&color=2b3240&label=license"></a>
 </p>
-
-A VISE Luau script for VODKA. Press one key and the water stops being murky: you see farther and brighter
-while diving. Above water everything looks as before.
-
-![Clear Water](clear-water-cover.png)
 
 **Download:** [latest release](https://github.com/nilszh/clear-water/releases/latest) (`Clear-Water-v1.0.zip`)
 

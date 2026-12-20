@@ -72,7 +72,7 @@ All settings are in the `CONFIG` table at the top of `clear-water.luau`. Save th
 ## Known limitations
 
 - A clearer view also shows more depth and more animals. Use *farther view* if *full view* is too much.
-- Pools, submarines and diving at night have not been tested specifically.
+- Works by day and in the evening. Pools and submarines have not been tested specifically.
 - Another mod that changes the same water values can conflict with this one.
 
 ## Uninstall
